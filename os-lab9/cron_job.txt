@@ -1,0 +1,3 @@
+Cron Job to run alarm.sh every day at 10:00 AM
+Codespaces environment does not support cron service
+0 10 * * * /workspaces/os-lab-7/alarmm.sh
